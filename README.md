@@ -1,14 +1,17 @@
 # Safety — Malaysian project safety law and guidance
 
-Turn OpenCode into a read-only safety-law assistant. Clone this repo, open it in OpenCode, select the **Safety** agent, and ask a question. Answers are grounded in the official documents stored in this repo, with the law, provision, page and official link.
+Repository: **https://github.com/zhafribs/jkkp-safety-law-agent**
+
+Turn OpenCode into a read-only safety-law assistant. Clone this repo into your `Projects` folder, open it in OpenCode, select the **Safety** agent, and ask a question. Answers are grounded in the official documents stored in this repo, with the law, provision, page and official link.
 
 Not legal advice. Verify current official texts and consult a qualified practitioner before relying on an answer for enforcement, prosecution or a formal submission.
 
 ## Quick start
 
 ```bash
-git clone <this-repo-url> safety-law-agent
-cd safety-law-agent
+mkdir -p ~/Projects
+git clone https://github.com/zhafribs/jkkp-safety-law-agent.git ~/Projects/jkkp-safety-law-agent
+cd ~/Projects/jkkp-safety-law-agent
 opencode
 ```
 
